@@ -7,7 +7,7 @@ cask "imark" do
   desc "Native Markdown reader for macOS"
   homepage "https://github.com/nelsonuhan/imark"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "imark.app"
 
