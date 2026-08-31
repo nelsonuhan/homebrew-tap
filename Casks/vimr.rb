@@ -19,7 +19,6 @@ cask "vimr" do
   end
 
   auto_updates true
-  depends_on macos: :high_sierra
 
   app "VimR.app"
   binary "#{appdir}/VimR.app/Contents/Resources/vimr"
