@@ -2,8 +2,7 @@ cask "extendfs" do
   version "1.2.0"
   sha256 "449fcbd4f16ed781c40b21a3585b780d54dc2d35557899626fd77c0296323364"
 
-  url "https://github.com/kthchew/ExtendFS/releases/download/v#{version}/ExtendFS.app.zip",
-      verified: "github.com/kthchew/ExtendFS/"
+  url "https://github.com/kthchew/ExtendFS/releases/download/v#{version}/ExtendFS.app.zip"
   name "ExtendFS"
   desc "Read-only ext2, ext3, and ext4 file system driver using FSKit"
   homepage "https://github.com/kthchew/ExtendFS"

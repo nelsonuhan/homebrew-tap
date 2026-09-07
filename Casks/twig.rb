@@ -12,9 +12,8 @@ cask "twig" do
 
   binary "twig"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                    args: ["-d", "com.apple.quarantine", "#{staged_path}/twig"],
-                    sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-d", "com.apple.quarantine", "{{staged_path}}/twig"]
   end
 end
