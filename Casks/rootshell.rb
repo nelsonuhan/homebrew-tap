@@ -1,14 +1,14 @@
 cask "rootshell" do
-  version "1.0.9,124"
-  sha256 "a0b930e29d21503b6cf4e1c4892b99ccfa72c8ca9cfa67550219d7b9e88e0cfd"
+  version "1.0.17,184"
+  sha256 "94de33ddacb9a530e27d6c6386adb2c1dcf2cc8acd5334493cd1bacc19c005a4"
 
-  url "https://beta.rootshell.com/downloads/rootshell-macos-#{version.csv.first}-#{version.csv.second}.tar.xz"
+  url "https://www.rootshell.com/downloads/rootshell-macos-#{version.csv.first}-#{version.csv.second}.tar.xz"
   name "rootshell"
   desc "Metal-accelerated terminal emulator with SSH, Kubernetes, and cloud support"
-  homepage "https://beta.rootshell.com/"
+  homepage "https://www.rootshell.com/"
 
   livecheck do
-    url "https://beta.rootshell.com/downloads/appcast.xml"
+    url "https://www.rootshell.com/downloads/appcast.xml"
     strategy :sparkle
   end
 
