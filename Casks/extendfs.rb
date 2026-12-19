@@ -12,6 +12,11 @@ cask "extendfs" do
     strategy :github_latest
   end
 
+  # `depends_on macos:` only supports major versions, but the app requires 15.6.
+  if MacOS.full_version < "15.6"
+    disable! date: "2026-12-19", because: "requires macOS 15.6 or later"
+  end
+
   depends_on macos: :sequoia
 
   app "ExtendFS.app"
