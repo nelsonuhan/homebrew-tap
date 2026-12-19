@@ -1,6 +1,6 @@
 cask "extendfs" do
-  version "1.2.0"
-  sha256 "449fcbd4f16ed781c40b21a3585b780d54dc2d35557899626fd77c0296323364"
+  version "1.2.2"
+  sha256 "7d56d7d590d85580ee9428b9708490307970110f8836530a17f83ea986d083b7"
 
   url "https://github.com/kthchew/ExtendFS/releases/download/v#{version}/ExtendFS.app.zip"
   name "ExtendFS"
